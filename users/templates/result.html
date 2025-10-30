@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Result</title>
+</head>
+<body>
+    <h1>Prediction Result</h1>
+    <p><strong>Prediction:</strong> {{ predicted_class }}</p>
+    <p><strong>Probability:</strong> {{ probability }}%</p>
+    <img src="{{ image_url }}" alt="CT Scan" width="300px">
+    <br><br>
+    <a href="{% url 'upload_ct_scan' %}">Upload Another</a>
+</body>
+</html>
+    
